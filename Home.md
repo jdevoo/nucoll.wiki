@@ -8,4 +8,4 @@ Find some additional examples below.
 
 [Retweeters](https://github.com/jdevoo/nucoll/wiki/Retweeters)
 
-[Digging Into Comments](https://github.com/jdevoo/nucoll/wiki/Digging-Into-Comments)
+[Digging Into Replies](https://github.com/jdevoo/nucoll/wiki/Digging-Into-Replies)
